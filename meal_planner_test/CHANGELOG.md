@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.31
+
+- Einkaufsliste: Jede Zeile lässt sich öffnen. „Entfernen“ nimmt sie von der Liste, mit
+  „Rückgängig“ – auch ohne Verbindung. Schon Gekauftes bleibt als gekauft stehen.
+- Einkaufsliste: Eine kleine Wolke neben der Menge zeigt, was auf diesem Handy noch nicht gesendet
+  ist.
+- Zwei Handys: Ändern beide dieselbe Zeile, ohne die Änderung des anderen zu sehen, entscheiden feste
+  Regeln (z. B. die größere Menge, gekauft bleibt gekauft). Wessen Änderung entfallen ist, bekommt
+  einen Hinweis, der bleibt, bis er weggewischt wird; mehrere zusammen mit „Ansehen“.
+- Einkaufsliste: Beim seitlichen Wischen im Prüfen-Blatt ist der nächste Eintrag schon daneben zu
+  sehen.
+- Einkaufsliste: Kürzerer Hinweis „N Zutaten zu Vorräten gelegt“.
+
 ## 0.2.30
 
 - Plan: Nach „Plan generieren“ bleibt der neue Plan auf dem Bildschirm, statt zum alten zu springen.
