@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.32
+
+- Home Assistant: Automationen und der Sprachassistent können die Einkaufsliste ändern und vorlesen –
+  „Auf die Liste“, „Menge dazu“, „Text“, „Abhaken“, „Liste vorlesen“. Dafür gibt es die Integration
+  „Meal Planner“ in Home Assistant.
+- Einstellungen › Verbindungen: Hier steht, ob Home Assistant verbunden ist, wann es sich zuletzt
+  gemeldet hat und für wen. Ein Admin erstellt den Schlüssel dafür (nur einmal sichtbar, mit
+  „Kopieren“) und kann ihn wieder entfernen.
+- Einkaufsliste: Eine geöffnete Zeile nennt bei getippten Mengen, wer sie eingetragen hat – „Nina“,
+  „Nina (per Sprache)“, „Home Assistant“ – statt „Manuell hinzugefügt“.
+
 ## 0.2.31
 
 - Einkaufsliste: Jede Zeile lässt sich öffnen. „Entfernen“ nimmt sie von der Liste, mit
