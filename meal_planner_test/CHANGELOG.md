@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.2.33
+
+- Wochenwechsel: Nach Mitternacht am Ende eines Plans kommt, was auf seiner Liste offen blieb, einmal
+  auf die Liste, auf der als Nächstes eingekauft wird – auch ohne offenes Handy. Gekauftes,
+  Entferntes und „Habe ich schon“ bleiben zurück. Geöffnet nennt eine Zeile, aus welcher Woche die
+  Menge stammt („aus 1. – 7. Dezember“); Nach Rezept sammelt sie unter „Aus früheren Wochen“.
+- Die alte Liste bleibt lesbar, „Archiviert“, ohne Haken und Eingabe; was weiterging, zeigt
+  „→ <Daten>“. Im Listenwechsler stehen die neuesten oben, ältere unter „Ältere Listen“.
+- Zwischen zwei Plänen zeigt die Einkaufsliste die Liste des nächsten Plans („Geplant“) und nimmt
+  Einträge dort auf. Ohne jeden Plan hat die leere Seite die Eingabe: der erste Eintrag legt eine
+  Liste an, die der nächste Plan übernimmt. Home Assistant macht es ebenso.
+- Ein Handy, das über Mitternacht offline war, verliert nichts: Haken und Änderungen an der alten
+  Liste landen bei den Sachen, die weitergingen.
+
 ## 0.2.32
 
 - Home Assistant: Automationen und der Sprachassistent können die Einkaufsliste ändern und vorlesen –
