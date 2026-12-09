@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.34
+
+- Cookidoo-Kalender: Einstellungen › Verbindungen hat jetzt eine Karte für Cookidoo. Ein Admin kann
+  dort „In den Cookidoo-Kalender eintragen“ einschalten (nach dem Update aus). Dann stehen die
+  Rezepte der bestätigten Pläne ab heute im Cookidoo-Kalender, so dass der Thermomix zeigt, was
+  heute gekocht wird. Jede Änderung am Plan folgt von selbst – ersetzen, hinzufügen, „Ende früher“,
+  löschen, wiederherstellen.
+- Meal Planner entfernt nur Einträge, die es selbst gemacht hat. Was jemand selbst in den Kalender
+  eingetragen hat, bleibt; Tage vor heute werden nie geändert. Rezepte aus dem Rezeptordner kann
+  Cookidoo nicht aufnehmen: ihre Mahlzeiten zeigen grau „nicht in Cookidoo“.
+- Antwortet Cookidoo nicht, versucht Meal Planner es nach 1, 5 und 30 Minuten und dann stündlich;
+  die Karte zeigt „Kalender nicht aktualisiert“ mit „Erneut“. Der Plan in der App bleibt vollständig.
+
 ## 0.2.33
 
 - Wochenwechsel: Nach Mitternacht am Ende eines Plans kommt, was auf seiner Liste offen blieb, einmal
