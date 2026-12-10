@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.35
+
+- Einstellungen › Verbindungen hat jetzt eine Karte „Google Gemini“, für alle sichtbar: welches
+  Modell plant, ob der Google-Schlüssel hinterlegt ist, und die letzte Anfrage mit Zeit, Aufgabe und
+  ob sie geklappt hat. Fehlt der Schlüssel, steht dort rot „Ohne Schlüssel keine Planung“.
+- Die Zeile unter „Verbindungen“ nennt Cookidoo, Home Assistant und Gemini; ist etwas nicht in
+  Ordnung, steht es dort rot.
+- Neu für Admins: Einstellungen › Wiederherstellung erklärt, wie man über die Sicherungen von Home
+  Assistant zu einem früheren Stand zurückkommt. Alle anderen sehen die Zeile nicht.
+
 ## 0.2.34
 
 - Cookidoo-Kalender: Einstellungen › Verbindungen hat jetzt eine Karte für Cookidoo. Ein Admin kann
