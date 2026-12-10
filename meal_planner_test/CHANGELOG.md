@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.36
+
+- Kochen: Jedes Rezept hat unter den Zahlen einen Knopf „Kochen“. Er öffnet die Kochansicht – ein
+  Schritt nach dem anderen, groß geschrieben, mit „Danach“ für den nächsten. Weiter und Zurück per
+  Knopf oder Wischen; „Fertig“ und × schließen sie wieder, gespeichert wird nichts.
+- Bei eigenen Rezepten stehen die Mengen im Schritt („Rucola 40 g“); unten nennt die Leiste
+  „Zutaten“, was dieser Schritt braucht. Sie öffnet die ganze Liste: grün ist, was jetzt gebraucht
+  wird („jetzt 40 g von 50 g“), Antippen hakt ab. Ersetzte Zutaten zeigen „statt …“, weggelassene
+  fehlen im Text.
+- Zeiten im Schritt sind Wecker: antippen startet ihn, mehrere laufen gleichzeitig und stehen oben.
+  Ist die Zeit um, piept und vibriert das Handy und ein rotes Band zeigt welcher Schritt; „Aus“
+  stoppt ihn. Solange ein Wecker läuft, fragt die App vor dem Schließen nach.
+- Der Bildschirm bleibt beim Kochen an („Bleibt an“), wo das Gerät es erlaubt.
+- Auf dem Tablet quer (ab 840 Pixel Breite) füllt die Kochansicht den Bildschirm: die Zutaten links
+  immer sichtbar, der Schritt rechts groß.
+- Der Tab „Zubereitung“ zeigt bei eigenen Rezepten jetzt auch die Mengen.
+
 ## 0.2.35
 
 - Einstellungen › Verbindungen hat jetzt eine Karte „Google Gemini“, für alle sichtbar: welches
