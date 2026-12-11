@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.37
+
+- Quer auf dem Tablet und am Laptop (ab 840 Pixel Breite) nutzt die App den ganzen Bildschirm: Links
+  steht eine Leiste mit HA, Heute, Plan, Einkauf und Rezepte, unten Einstellungen. Die Leiste unten
+  und das Zahnrad oben fallen dort weg. Schmaler und auf dem Handy bleibt alles wie bisher.
+- Rezepte, Plan und Einstellungen stehen nebeneinander: links die Liste, rechts das Gewählte. Beim
+  Plan sind das die Tage und das gewählte Gericht mit „Kochen“; ‹ › oben blättern zwischen den Plänen.
+  „Neuer Plan“ und „Slots bearbeiten“ stehen in zwei Spalten.
+- Einkauf zeigt die Abteilungen in zwei Spalten. Am Laptop stehen Hinweise, „Vermutlich da“ und
+  Vorräte rechts daneben, auf dem Tablet öffnet je ein Knopf über der Liste sie.
+- Neu: „Heute“ – die Woche als Bildstreifen, das Gericht des Abends mit seinen Zutaten und daneben
+  die Einkaufsliste zum Abhaken. Ein Gerät, das in Einstellungen › Geräte „Küchentablet“ eingeschaltet
+  hat, startet quer mit „Heute“; alle anderen starten wie bisher dort, wo man zuletzt war.
+- Menüs, Blätter und Meldungen quer: Das Halten-Menü steht neben der Karte, Rechtsklick öffnet es
+  am Laptop; Blätter stehen mittig unten; Meldungen erscheinen unten in der Spalte, in der man
+  gerade war.
+
 ## 0.2.36
 
 - Kochen: Jedes Rezept hat unter den Zahlen einen Knopf „Kochen“. Er öffnet die Kochansicht – ein
