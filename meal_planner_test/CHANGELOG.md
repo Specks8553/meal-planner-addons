@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.2.38
+
+- Nur im Test-Add-on: Einstellungen › System › „Tests“ – alle offenen Gerätetests in elf Gruppen,
+  die Gruppen dieses Geräts oben. Jeder Test hat seine Schritte und was passieren soll; markiere
+  ihn als Bestanden, Nicht bestanden oder Nicht gemacht, schreib eine Notiz dazu und hänge ein Foto
+  oder Video an. Jede Gruppe hat eine eigene Notiz und „Sonstiges“ für alles, was zu keinem Test
+  gehört.
+- Alles geht sofort auf den Server des Test-Add-ons und bleibt dort, auch wenn das Handy oder der
+  PC abstürzt; „Auf dem Server · 14:32“ steht erst da, wenn er es hat. Ohne Verbindung wartet es auf
+  dem Gerät und geht mit, sobald sie zurück ist. Belege brauchen Verbindung.
+- „Los“ öffnet die Stelle, an der ein Test beginnt; unten links bleibt „Test <Nummer>“ stehen –
+  antippen, und du markierst ihn, ohne die Stelle zu verlassen. Eine Rückmeldung oder ein
+  Fehlerbericht in dieser Zeit gehört zu diesem Test.
+- Die App vom Startbildschirm dreht sich jetzt mit dem Gerät: Quer auf dem Tablet bleibt sie quer,
+  statt sich ins Hochformat zurückzudrehen. Ob sich ein Gerät dreht, bestimmt seine eigene
+  Einstellung „Automatisch drehen“. Damit es gleich wirkt, die App vom Startbildschirm entfernen
+  und neu hinzufügen.
+
 ## 0.2.37
 
 - Quer auf dem Tablet und am Laptop (ab 840 Pixel Breite) nutzt die App den ganzen Bildschirm: Links
