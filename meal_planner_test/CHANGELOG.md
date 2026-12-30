@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.40
+
+- Einkaufsliste ohne Wochenplan: Sie heißt jetzt „Einkaufsliste · <Supermarkt>“, zeigt „N von M
+  erledigt“ und hat „Sortieren“ wie die Liste eines Plans.
+- „Liste archivieren“ im Listenwechsler (oben auf den Listennamen tippen): Die Liste wird
+  archiviert und eine neue, leere Liste beginnt. Ein Schalter nimmt die noch offenen Artikel mit
+  oder lässt sie auf der alten Liste. Geht nur mit Verbindung.
+- Archivierte Listen heißen nach ihrem Zeitraum („2. – 30. Dezember“) und bleiben unter den
+  abgeschlossenen Listen lesbar.
+
 ## 0.2.39
 
 - Einkaufsliste: Neben „Artikel hinzufügen…“ öffnet ein neuer Knopf „Mehrere hinzufügen“. Füg eine
