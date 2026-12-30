@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.2.39
+
+- Einkaufsliste: Neben „Artikel hinzufügen…“ öffnet ein neuer Knopf „Mehrere hinzufügen“. Füg eine
+  ganze Liste ein oder tipp sie – ein Artikel pro Zeile, „Brot, Butter, Käse“ wird zu drei.
+  Darunter siehst du sofort, was passiert: neu, kommt zu einer Menge dazu, steht schon auf der
+  Liste. Antippen ändert eine Zeile, das Kästchen nimmt sie heraus; „N hinzufügen“ trägt alles auf
+  einmal ein, „Rückgängig“ nimmt alles wieder heraus.
+- Mehrere Zeilen ins normale Feld eingefügt öffnen dasselbe Blatt.
+- „Foto wählen“: ein Einkaufszettel, ein Screenshot oder die Zutatenliste aus dem Kochbuch. Das
+  in Einstellungen › Agent gewählte Modell liest es; du prüfst die Vorschau wie bei Text. Deine
+  Vorräte (Salz, Öl …) stehen da, sind aber nicht angehakt. Fotos gehen nur mit Verbindung.
+- Teilen aus WhatsApp und anderen Apps: Meal Planner steht im Teilen-Menü von Android (nur die App
+  auf dem Startbildschirm; Android braucht dafür bis zu einen Tag nach dem Update).
+- Agent-Läufe zeigt „Foto lesen“ mit dem Foto, was gelesen wurde und wer; das Foto bleibt 30 Tage.
+
 ## 0.2.38
 
 - Nur im Test-Add-on: Einstellungen › System › „Tests“ – alle offenen Gerätetests in elf Gruppen,
